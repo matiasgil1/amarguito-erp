@@ -1,0 +1,8 @@
+{
+  "name": "Amarguito ERP",
+  "description": "Un sistema integral de gestión para ventas de mates y accesorios con dashboard inteligente, inventario con alertas de stock y punto de venta con generación de recibos PDF.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
